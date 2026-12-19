@@ -5,3 +5,7 @@ Ce projet permet de pratiquer :
 - La gestion des branches.
 - Les commits.
 - La synchronisation avec un dépôt distant.
+
+## Modification du développeur B
+
+Cette modification a été effectuée directement sur GitHub pour tester la synchronisation.
