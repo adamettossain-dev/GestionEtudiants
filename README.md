@@ -9,3 +9,7 @@ Ce projet permet de pratiquer :
 ## Modification du développeur B
 
 Cette modification a été effectuée directement sur GitHub pour tester la synchronisation.
+
+## Test Git Fetch
+
+Cette modification permet de comparer git fetch et git pull.
